@@ -1,0 +1,27 @@
+headers = {
+    'accept': '*/*',
+    'accept-language': 'en-US,en;q=0.9',
+    'access_token': 'null',
+    'app_client': 'consumer_web',
+    'app_version': '52434332',
+    'auth_key': 'c761ec3633c22afad934fb17a66385c1c06c5472b4898b866b7306186d0bb477',
+    'cache-control': 'no-cache',
+    'content-type': 'application/json',
+    'device_id': 'c7b5162979b0c52a',
+    'pragma': 'no-cache',
+    'priority': 'u=1, i',
+    'referer': 'https://blinkit.com/',
+    'rn_bundle_version': '1009003012',
+    'sec-ch-ua': '"Chromium";v="148", "Google Chrome";v="148", "Not/A)Brand";v="99"',
+    'sec-ch-ua-mobile': '?1',
+    'sec-ch-ua-platform': '"Android"',
+    'sec-fetch-dest': 'empty',
+    'sec-fetch-mode': 'cors',
+    'sec-fetch-site': 'same-origin',
+    'session_uuid': 'e5e90785-7ccf-4615-b53c-36ae362f23b9',
+    'user-agent': 'Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Mobile Safari/537.36',
+    'web_app_version': '1008010016',
+    # 'cookie': '_fbp=fb.1.1777536993354.243636489461895285; gr_1_deviceId=c5edd62f-76bf-4027-bc6f-1923798fbd64; city=; __cf_bm=_BOiKAlMlEXjpV1zM_ABq_XdOunWEW4I0KYXrYPcp5k-1779789174.2769864-1.0.1.1-GnM2W.MtREbn6J9EE122onnY5xDLOPz1pef9VjNJ5Fgz6in0.V6zR2pdBUkdtebH1BAN9JEuHXX5PoCw2ofehdxi2kt3NZL_8sWexm58dEIc2RvEiKP4k2_0MjwOlRUd; gr_1_lat=23.0287054; gr_1_lon=72.6332188; gr_1_locality=Ahmedabad; gr_1_landmark=undefined; _gid=GA1.2.1482393497.1779789176; _gcl_au=1.2.1743186657.1777536993; _ga=GA1.2.1448671245.1777536993; _ga_DDJ0134H6Z=GS2.2.s1779789198$o5$g1$t1779789224$j34$l0$h0; _ga_JSMJG966C7=GS2.1.s1779789198$o8$g1$t1779789224$j34$l0$h0; _cfuvid=_YviXvNA9byYPcKpfmINqj6i5KYv02tY_kCv5y0dtMw-1779789229.7814157-1.0.1.1-QpXlIiZPhaAAIqZpbvStKQcNS0p4TQOdKa.jcjhwS_o',
+}
+
+AUTO_SUGGEST_BLIKIT = 'https://blinkit.com/location/autoSuggest'
